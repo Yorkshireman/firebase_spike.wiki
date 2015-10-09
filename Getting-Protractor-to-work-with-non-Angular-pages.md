@@ -24,4 +24,6 @@ describe('Firebase Spike', function() {
 ```
 I _think_ the `afterEach` block may be needed because I suspect that the ignoreSynchronization may be left at `false` for another subsequent test suite? And if that test suite is for an Angularjs page, that needs to be set to `true`.
 
+Protractor is designed to run on Angular pages by default, so will look for Angular unless told otherwise, and will break if it doesn't find an Angular module.
+
 
