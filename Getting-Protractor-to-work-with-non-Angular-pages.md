@@ -4,7 +4,7 @@ example:
 ```js
 describe('Firebase Spike', function() {
 
-	beforeEach(function() {
+    beforeEach(function() {
    	browser.ignoreSynchronization = true;
     browser.get('http://localhost:8080/index.html');
   });
